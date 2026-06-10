@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Maison Aurelia Catering</title>
+    <meta
+      name="description"
+      content="Luxury catering for private dinners, weddings, brand salons, and intimate celebrations."
+    />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="script" href="script.js" />
+    <script
+      defer
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"
+      integrity="sha512-7eHRwcbYkK4d9g/6tD/mhkf++eoTHwpNM9woBxtPUBWm67zeAfFC+HrdoE2GanKeocly/VxeLvIqwvCdk7qScg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script
+      defer
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"
+      integrity="sha512-onMTRKJBKz8Da0pH3kiB7nIJ3gmC5RrB3PZac2aNCu8av3uMZrCpSFk+wFBuxlUZQCpZqhzHME9Y9p2fVXr5iA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <header class="site-header" data-animate="fade-down">
+      <a class="brand" href="#top" aria-label="Maison Aurelia home">
+        <span class="brand-mark">MA</span>
+        <span>Maison Aurelia</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#menus">Menus</a>
+        <a href="#occasions">Occasions</a>
+        <a href="#journal">Journal</a>
+      </nav>
+      <a class="header-link" href="#inquiry">Reserve</a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" data-animate="image-reveal">
+          <img
+            src="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1800&q=82"
+            alt="Elegant plated catering service with canapes and champagne"
+          />
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow" data-animate="fade-up">Luxury catering atelier</p>
+          <h1 id="hero-title" data-animate="fade-up">Maison Aurelia</h1>
+          <p class="hero-copy" data-animate="fade-up">
+            Sculpted menus, polished service, and atmospheric dining for private
+            homes, garden weddings, gallery openings, and executive
+            celebrations.
+          </p>
+          <div class="hero-actions" data-animate="fade-up">
+            <a class="button primary" href="#inquiry">Plan an event</a>
+            <a class="button secondary" href="#menus">Explore menus</a>
+          </div>
+        </div>
+        <aside
+          class="hero-panel"
+          aria-label="Signature service"
+          data-animate="fade-up"
+        >
+          <span>Signature season</span>
+          <strong>Botanical tasting tables</strong>
+          <p>
+            Seven courses, floral pairings, and white-glove service for 18 to 80
+            guests.
+          </p>
+        </aside>
+      </section>
+
+      <section class="intro section-grid">
+        <div data-animate="fade-up">
+          <p class="eyebrow">The house style</p>
+          <h2>
+            Food that behaves like architecture and still feels deeply personal.
+          </h2>
+        </div>
+        <p data-animate="fade-up">
+          Every event begins with a mood, a room, and a guest list. From there,
+          our chefs build a menu with quiet drama: crisp textures, jewel-toned
+          produce, generous pacing, and a service team that understands when to
+          appear and when to disappear.
+        </p>
+      </section>
+
+      <section class="feature-band" id="menus">
+        <div class="feature-image" data-animate="image-reveal">
+          <img
+            src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1400&q=82"
+            alt="Fine dining table set for an intimate catered dinner"
+          />
+        </div>
+        <div class="feature-copy" data-animate="fade-up">
+          <p class="eyebrow">Menus</p>
+          <h2>Composed around the hour, the season, and the room.</h2>
+          <div class="menu-list">
+            <article>
+              <span>01</span>
+              <h3>Private Suppers</h3>
+              <p>
+                Four to nine courses, tableside finishing, and cellar pairings.
+              </p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Wedding Weekends</h3>
+              <p>
+                Welcome dinners, reception service, late-night bites, and
+                brunch.
+              </p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Brand Salons</h3>
+              <p>
+                Editorial canapes, champagne towers, and elegant circulation
+                menus.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="occasions"
+        id="occasions"
+        aria-labelledby="occasions-title"
+      >
+        <div class="section-heading" data-animate="fade-up">
+          <p class="eyebrow">Occasions</p>
+          <h2 id="occasions-title">Designed for memorable rooms.</h2>
+        </div>
+        <div class="occasion-grid">
+          <article data-animate="fade-up">
+            <img
+              src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80"
+              alt="Luxury wedding dining table with flowers and candlelight"
+            />
+            <h3>Estate weddings</h3>
+            <p>
+              Ceremony-to-supper choreography for homes, gardens, and heritage
+              venues.
+            </p>
+          </article>
+          <article data-animate="fade-up">
+            <img
+              src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&w=900&q=80"
+              alt="Guests at an elegant evening reception"
+            />
+            <h3>Private galas</h3>
+            <p>
+              Immaculate flow, passed plates, seated courses, and polished bar
+              service.
+            </p>
+          </article>
+          <article data-animate="fade-up">
+            <img
+              src="https://images.unsplash.com/photo-1543352634-a1c51d9f1fa7?auto=format&fit=crop&w=900&q=80"
+              alt="Beautifully arranged seasonal salad for catering"
+            />
+            <h3>Seasonal salons</h3>
+            <p>
+              Intimate culinary gatherings with produce-forward menus and
+              graceful pacing.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="quote-band" id="journal">
+        <blockquote data-animate="fade-up">
+          “The table should feel inevitable: the flowers, the glassware, the
+          first bite, the pause before dessert. Our work is to make every detail
+          look effortless.”
+        </blockquote>
+        <p data-animate="fade-up">Elena James, Culinary Director</p>
+      </section>
+
+      <section class="inquiry" id="inquiry">
+        <div data-animate="fade-up">
+          <p class="eyebrow">Inquiries</p>
+          <h2>
+            Begin with the date, the guest count, and the feeling you want in
+            the room.
+          </h2>
+        </div>
+        <a
+          class="button primary"
+          href="mailto:events@maisonaurelia.example"
+          data-animate="fade-up"
+        >
+          events@maisonaurelia.com
+        </a>
+      </section>
+    </main>
+  </body>
+</html>
